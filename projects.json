@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Young Pain Studio",
+    "category": "Application",
+    "description": "Stream to TikTok, Twitch and Kick with separate portrait and landscape scenes, selectable capture devices and live VST3 audio controls.",
+    "version": "Windows x64 preview",
+    "size": 159694848,
+    "checksum": "5df938de98a352442a42f44fbf6ee68c7e76485271e8f8fb20775fe2fe49e5c4",
+    "id": "young-pain-studio",
+    "tag": "studio-preview-v1",
+    "filename": "Young-Pain-Studio.exe"
+  }
+]
