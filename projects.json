@@ -1,5 +1,17 @@
 [
   {
+    "name": "Streamers Hub Chat Box",
+    "version": "1.1 Windows x64 preview",
+    "description": "Transparent chat and viewer overlays for OBS Studio 33 on Windows x64. Twitch and Kick are included. YouTube and Rumble require API credentials. TikTok requires Python and an optional connector. Extract the ZIP and run the unsigned setup.",
+    "category": "Plugin",
+    "filename": "Streamers-Hub-Chat-Box-1.1-Windows-x64.zip",
+    "size": 12373402,
+    "checksum": "6a105c031a49e50a5c279b4f0c7691f6eadbb7cf875f4e02a4cf80d6d09a69d2",
+    "id": "streamers-hub-chat-box",
+    "tag": "hub-streamers-hub-chat-box-de916870f4b4d6ee",
+    "release": 493311522
+  },
+  {
     "name": "Young Pain Studio",
     "version": "Windows x64 preview (ZIP)",
     "description": "Stream to TikTok, Twitch and Kick with separate portrait and landscape scenes, selectable capture devices and live VST3 audio controls.",
