@@ -1,5 +1,17 @@
 [
   {
+    "id": "young-pain-studio",
+    "name": "Young Pain Studio",
+    "version": "Windows x64 preview 2",
+    "category": "Application",
+    "description": "Stream to TikTok, Twitch and Kick with portrait and landscape scenes, selectable capture devices and live VST3 controls. This preview adds aspect-locked game resizing, optional web widgets, full-resolution overlays and smoother video previews.",
+    "filename": "Young-Pain-Studio-Windows-x64-preview-2.zip",
+    "checksum": "f6f1f4c369232851846325ceb144fc0f4ae64246c7423927415a1c65bcb5065e",
+    "size": 173056140,
+    "tag": "hub-young-pain-studio-f6f1f4c369232851",
+    "release": 494028419
+  },
+  {
     "name": "Streamers Hub Chat Box",
     "version": "1.1 Windows x64 preview",
     "description": "Transparent chat and viewer overlays for OBS Studio 33 on Windows x64. Twitch and Kick are included. YouTube and Rumble require API credentials. TikTok requires Python and an optional connector. Extract the ZIP and run the unsigned setup.",
@@ -10,17 +22,5 @@
     "id": "streamers-hub-chat-box",
     "tag": "hub-streamers-hub-chat-box-de916870f4b4d6ee",
     "release": 493311522
-  },
-  {
-    "name": "Young Pain Studio",
-    "version": "Windows x64 preview (ZIP)",
-    "description": "Stream to TikTok, Twitch and Kick with separate portrait and landscape scenes, selectable capture devices and live VST3 audio controls.",
-    "category": "Application",
-    "filename": "Young_Pain_Studio.zip",
-    "size": 158666414,
-    "checksum": "47fa4456e2fec2ed5631ddba6126ecb2f4c97d510bef26c113a7584ad80c745b",
-    "id": "young-pain-studio",
-    "tag": "hub-young-pain-studio-d877de7bf068e9ef",
-    "release": 492840328
   }
 ]
